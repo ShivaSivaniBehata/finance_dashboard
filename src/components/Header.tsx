@@ -1,7 +1,7 @@
 function Header() {
   return (
-    <header>
-      <h1>Fintrack</h1>
+    <header className="bg-blue-700 text-white px-6 py-4">
+      <h1 className="text-xl font-bold">Fintrack</h1>
     </header>
   );
 }
